@@ -1,0 +1,105 @@
+/* index.css */
+
+/* Reset a few basics */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  background: linear-gradient(
+    135deg,
+    #e0f7ff,
+    #d6e9ff,
+    #e8f0ff
+  );
+  background-size: 400% 400%;
+  min-height: 100vh;
+}
+/* Center main container */
+.container {
+  max-width: 900px;
+  margin-top: 40px;
+}
+
+/* Card styling */
+.card {
+  border-radius: 12px;
+  border: 1px solid #dee2e6;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Buttons */
+.btn {
+  border-radius: 8px;
+}
+
+.btn-primary {
+  background-color: #0d6efd;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #0b5ed7;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+}
+
+.btn-outline-danger {
+  border-color: #dc3545;
+  color: #dc3545;
+}
+
+.btn-outline-danger:hover {
+  background-color: #dc3545;
+  color: #fff;
+}
+
+/* Table styling */
+.table {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table th {
+  background-color: #0d6efd;
+  color: white;
+  text-align: center;
+}
+
+.table td {
+  text-align: center;
+}
+
+/* Alerts */
+.alert-info {
+  background-color: #e9f3ff;
+  color: #084298;
+  border: 1px solid #b6d4fe;
+  border-radius: 10px;
+}
+
+/* Inputs */
+.form-control {
+  border-radius: 8px;
+}
+
+/* Headings */
+h1, h5 {
+  font-weight: 600;
+}
+
+/* Footer (optional if you add later) */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #6c757d;
+  font-size: 0.9rem;
+}
